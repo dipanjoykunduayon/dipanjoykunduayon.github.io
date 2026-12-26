@@ -96,10 +96,10 @@
 
 /* Mobile Hero Character Visibility Fix */
 @media (max-width: 680px) {
-  .hero-photo {
-    background-position: center, center, right center;
-    background-size: cover, cover, auto 100%;
-    background-repeat: no-repeat, no-repeat, no-repeat;
-    opacity: .58;
-  }
+  .hero-photo{
+  background-position:center, center, 82% center;
+  background-size:cover, cover, auto 100%;
+  background-repeat:no-repeat, no-repeat, no-repeat;
+  opacity:.58;
+}
 }

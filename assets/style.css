@@ -90,3 +90,15 @@
  .showcase-image-overlay h3{font-size:17px}
  .showcase-image-overlay p{font-size:10px}
 }
+
+
+
+/* Mobile Hero Character Visibility Fix */
+@media (max-width: 680px) {
+  .hero-photo {
+    background-position: center, center, right center;
+    background-size: cover, cover, auto 100%;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    opacity: .58;
+  }
+}
